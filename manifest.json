@@ -1,0 +1,10 @@
+{
+  "name": "Kalshi BTC 15-minute Paper Bot",
+  "short_name": "BTC 15m Bot",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d17",
+  "theme_color": "#0b1220",
+  "description": "iPhone-friendly BTC 15-minute paper trading dashboard",
+  "icons": []
+}
